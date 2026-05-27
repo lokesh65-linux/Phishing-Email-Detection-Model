@@ -1,0 +1,13 @@
+text,label
+"Congratulations! You won a free iPhone. Click here now!",phishing
+"Your account has been suspended. Verify immediately.",phishing
+"Urgent! Reset your password now.",phishing
+"Claim your free reward today.",phishing
+"Verify your OTP to continue.",phishing
+"Bank account login required immediately.",phishing
+"Meeting scheduled tomorrow at 10 AM.",safe
+"Please review the attached project report.",safe
+"Lunch at 1 PM today?",safe
+"Team meeting postponed to Friday.",safe
+"Your order has been shipped successfully.",safe
+"Assignment submission deadline extended.",safe
